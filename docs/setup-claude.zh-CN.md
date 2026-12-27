@@ -1,6 +1,6 @@
 # 准备：使用 Claude Code
 
-[English](setup-claude.md) · [日本語](setup-claude.ja.md) · [한국어](setup-claude.ko.md) · [使用 Codex 时](setup-codex.zh-CN.md) · [README](../README.zh-CN.md)
+[English](setup-claude.md) · [日本語](setup-claude.ja.md) · [한국어](setup-claude.ko.md) · [使用 Codex 时](setup-codex.zh-CN.md) · [使用 omp 时](setup-omp.zh-CN.md) · [README](../README.zh-CN.md)
 
 这是用 Claude Code 使用 Charakuru 的准备步骤。套件的说明文件是 `AGENTS.md`，Claude Code 会通过套件中的 `CLAUDE.md` 读取同样的内容。不需要把 Skills 安装到 Claude Code（每次请求时都会直接读取套件的 `skills/`）。
 
@@ -53,9 +53,9 @@ Claude Code 本身不能生成图像，所以第一次启动时会询问“图�
 
 ## 4. 启动
 
-- 双击解压后文件夹中的 `start-windows.cmd`（Windows）或 `start-mac.command`（macOS）。应用启动后，浏览器会打开 `http://127.0.0.1:8766/app/`。
+- 双击解压后文件夹中的 `start-windows.cmd`（Windows）或 `start-mac.command`（macOS）。应用启动后会在浏览器中打开。
   - 如果已经在运行，不会再启动第二个，而是打开同一个应用。
-  - 如果 8766 端口被其他应用占用，会从 8767 开始依次使用空闲的端口。
+  - 如果默认端口被其他应用占用，会依次使用下一个空闲端口。
   - 如果没有 Node.js 或版本低于 22，会显示提示并停止。
   - 关闭一同打开的窗口，应用也会退出。
 - **macOS**：从下载的 ZIP 解压出的 `start-mac.command`，第一次可能会因“无法验证开发者”而被阻止。请在 Finder 中右键（Control＋点击）→“打开”。仍无法打开时，在终端运行 `chmod +x start-mac.command` 后再打开。

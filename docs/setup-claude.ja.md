@@ -1,6 +1,6 @@
 # 準備：Claude Code で使う
 
-[English](setup-claude.md) · [한국어](setup-claude.ko.md) · [简体中文](setup-claude.zh-CN.md) · [Codex で使う場合](setup-codex.ja.md) · [README](../README.ja.md)
+[English](setup-claude.md) · [한국어](setup-claude.ko.md) · [简体中文](setup-claude.zh-CN.md) · [Codex で使う場合](setup-codex.ja.md) · [omp で使う場合](setup-omp.ja.md) · [README](../README.ja.md)
 
 きゃらくるを Claude Code で使うための準備です。キットの指示文は `AGENTS.md` で、Claude Code はキットに入っている `CLAUDE.md` から同じ内容を読みます。Skills を Claude Code に入れる作業はいりません（依頼のたびに、キットの `skills/` の中を直接読みます）。
 
@@ -53,9 +53,9 @@ Claude Code には画像を作る機能がないため、最初の起動で聞�
 
 ## 4. 起動する
 
-- 展開したフォルダの `start-windows.cmd`（Windows）か `start-mac.command`（macOS）をダブルクリックします。アプリが起動し、ブラウザで `http://127.0.0.1:8766/app/` が開きます。
+- 展開したフォルダの `start-windows.cmd`（Windows）か `start-mac.command`（macOS）をダブルクリックします。アプリが起動し、ブラウザで開きます。
   - すでに起動しているときは、2つ目を立てずに同じアプリを開きます。
-  - 8766 番がほかのアプリで使われているときは、8767 番から順に空いている番号を使います。
+  - 既定のポートがほかのアプリで使われているときは、次の空いている番号を使います。
   - Node.js がない、または 22 より古いときは、その旨を表示して止まります。
   - 一緒に開くウィンドウを閉じると、アプリも終わります。
 - **macOS の場合**：ダウンロードした ZIP から展開した `start-mac.command` は、初回に「開発元を確認できない」と止められることがあります。Finder で右クリック（Control＋クリック）→「開く」で開きます。開けないときは、ターミナルで `chmod +x start-mac.command` を実行してから開き直します。

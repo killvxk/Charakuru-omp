@@ -19,7 +19,7 @@
 <p align="center">
   <img alt="version" src="https://img.shields.io/badge/version-2.0.0-22d3ee">
   <img alt="output" src="https://img.shields.io/badge/output-VRM%201.0-a78bfa">
-  <img alt="agent" src="https://img.shields.io/badge/agent-Claude%20Code%20%7C%20Codex-f97316">
+  <img alt="agent" src="https://img.shields.io/badge/agent-Claude%20Code%20%7C%20Codex%20%7C%20omp-f97316">
   <img alt="license" src="https://img.shields.io/badge/license-source--available-64748b">
 </p>
 
@@ -33,7 +33,7 @@
 
 ## きゃらくるとは
 
-きゃらくるは、キャラクターの全身画像1枚から VRM 1.0 のアバターを制作するためのキットです。PC で起動してブラウザで操作する制作アプリと、AI エージェント（Claude Code または Codex）が使う制作手順（Skills）で構成されています。
+きゃらくるは、キャラクターの全身画像1枚から VRM 1.0 のアバターを制作するためのキットです。PC で起動してブラウザで操作する制作アプリと、AI エージェント（Claude Code・Codex・omp）が使う制作手順（Skills）で構成されています。
 
 制作は7つの工程に分かれています。画像の生成、Tripo による 3D モデル化、組み立て、骨と揺れものの設定、表情の作成はエージェントが Skills に沿って行います。利用者はアプリで各工程の結果を確認し、修正点を伝えて次の工程を依頼します。
 
@@ -92,7 +92,7 @@
 | | |
 | --- | --- |
 | 💻 PC | Windows または macOS |
-| 🤖 エージェント | Claude Code または Codex |
+| 🤖 エージェント | Claude Code・Codex・omp |
 | 🧊 Tripo Studio のアカウント | 3D モデルの生成に Tripo のクレジットを使います |
 | 🖼️ 画像 | 使用権のある、好きなキャラクターの全身が写った画像（PNG・JPEG・WebP） |
 
@@ -107,7 +107,7 @@
 >
 > <a href="https://tripo.pxf.io/ZVeGLR?p.invite_code=IVLLEH"><img alt="招待リンクで登録する" src="https://img.shields.io/badge/%E6%8B%9B%E5%BE%85%E3%83%AA%E3%83%B3%E3%82%AF%E3%81%A7%E7%99%BB%E9%8C%B2%E3%81%99%E3%82%8B-Tripo%20Studio-facc15?style=for-the-badge"></a>
 
-1. Claude Code か Codex に、次のように依頼します。
+1. Claude Code・Codex・omp に、次のように依頼します。
 
    ```text
    https://github.com/nanocle/Charakuru のキットを準備して、アプリを起動してください。
@@ -121,22 +121,22 @@
 <summary><b>エージェント向け：キットの準備</b></summary>
 
 1. [Releases](https://github.com/nanocle/Charakuru/releases) から最新の `charakuru-<版>-….zip` をダウンロードします。GitHub が自動で付ける「Source code」の ZIP にはキットが入っていません。
-2. 同期フォルダ（OneDrive・Dropbox・iCloud Drive など）の外の、短いパスに展開します（例：`C:\charakuru`、`~/charakuru`）。
+2. 同期フォルダ（OneDrive・Dropbox・iCloud Drive など）の外の、短いパスに展開します。
 3. 次のものを確認します。インストールが必要な場合は、先にユーザーの許可を得ます。
    - Node.js 22 以上
    - Blender 5.2 以上と VRM Add-on for Blender
    - Tripo Studio MCP（サインインはユーザーが行います）
    - Claude Code の場合は Claude in Chrome（Tripo Studio での画像生成に使います）
 
-   詳細：[Claude Code の準備](docs/setup-claude.ja.md) ／ [Codex の準備](docs/setup-codex.ja.md)
-4. `start-windows.cmd`（Windows）か `start-mac.command`（macOS）、またはキットのフォルダで `npm start` を実行してアプリを起動します。アプリは `http://127.0.0.1:8766/app/` で開きます。起動したウィンドウは閉じません。
+   詳細：[Claude Code の準備](docs/setup-claude.ja.md) ／ [Codex の準備](docs/setup-codex.ja.md) ／ [omp の準備](docs/setup-omp.ja.md)
+4. `start-windows.cmd`（Windows）か `start-mac.command`（macOS）、またはキットのフォルダで `npm start` を実行してアプリを起動します。アプリはブラウザで開きます。起動したウィンドウは閉じません。
 5. キットのフォルダの `AGENTS.md` を読みます。そのあと、アプリの「新しく作る」から画像を読み込むようユーザーに伝えます。以降の依頼は、アプリがコピーした依頼文としてユーザーから届きます。
 
 </details>
 
 ## 依頼のしかた
 
-各工程の右下にある依頼のボタン（「画像制作を依頼」など）を押すと、依頼文が表示されます。「依頼文をコピー」を押し、Claude Code か Codex のチャットに貼り付けて送ります。依頼文には書き足すこともできます。
+各工程の右下にある依頼のボタン（「画像制作を依頼」など）を押すと、依頼文が表示されます。「依頼文をコピー」を押し、Claude Code・Codex・omp のチャットに貼り付けて送ります。依頼文には書き足すこともできます。
 
 エージェントが作業している間は、アプリの右側に作業の流れと進み具合が表示されます。作業が終わると、アプリは次の工程の画面に切り替わります。途中で止めるときは「作業を中断する」を押します。その工程の依頼の前に戻ります。同時に作業できるのは1体です。
 
@@ -158,7 +158,7 @@ Tripo 公式 Discord に、きゃらくる専用のカテゴリがあります�
 
 ## 補足
 
-- **保存場所**：キャラクターはキットのフォルダの外に自動で保存され、キットを新しい版に入れ替えても残ります。Windows は `%APPDATA%\Charakuru\characters`、macOS は `~/Library/Application Support/Charakuru/characters` です。削除したキャラクターは、この中のごみ箱（`.trash`）に移ります。
+- **保存場所**：キャラクターはキットのフォルダの外に自動で保存され、キットを新しい版に入れ替えても残ります。Windows と macOS のそれぞれのアプリ専用フォルダに保存されます。削除したキャラクターは、この中のごみ箱（`.trash`）に移ります。
 - **キットの置き場所**：同期フォルダや長いパスにキットを置くと、ファイルを開けずに作業が失敗することがあります。
 - **ウイルス対策ソフト**：起動ファイルや Blender の動作が止められた場合は、ウイルス対策ソフトの隔離の一覧を確認してください。
 - 表情の作り方の詳細は[表情の制作](docs/expression-authoring.ja.md)にあります。
@@ -246,7 +246,7 @@ Tripo 公式 Discord に、きゃらくる専用のカテゴリがあります�
     <td width="50%" valign="top">
       <img src="docs/images/readme/ja/settings.jpg" alt="設定の画面" width="100%"><br>
       <b>設定</b><br>
-      言語（日本語・英語・韓国語・簡体字中国語）、テーマ（ライト・ダーク）、使うエージェント（Claude・Codex）、画像の作り方（Tripo の画像生成・自分の画像生成）を切り替えます。キャラクターの保存場所もここで確認できます。キャラクターの色によって見やすさが変わるため、見づらいときはテーマを切り替えてください。
+      言語（日本語・英語・韓国語・簡体字中国語）、テーマ（ライト・ダーク）、使うエージェント（Claude・Codex・omp）、画像の作り方（Tripo の画像生成・自分の画像生成）を切り替えます。キャラクターの保存場所もここで確認できます。キャラクターの色によって見やすさが変わるため、見づらいときはテーマを切り替えてください。
     </td>
     <td width="50%" valign="top"></td>
   </tr>

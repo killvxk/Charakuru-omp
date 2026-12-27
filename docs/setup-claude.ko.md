@@ -1,6 +1,6 @@
 # 준비: Claude Code로 사용하기
 
-[English](setup-claude.md) · [日本語](setup-claude.ja.md) · [简体中文](setup-claude.zh-CN.md) · [Codex로 사용하는 경우](setup-codex.ko.md) · [README](../README.ko.md)
+[English](setup-claude.md) · [日本語](setup-claude.ja.md) · [简体中文](setup-claude.zh-CN.md) · [Codex로 사용하는 경우](setup-codex.ko.md) · [omp로 사용하는 경우](setup-omp.ko.md) · [README](../README.ko.md)
 
 Charakuru를 Claude Code로 사용하기 위한 준비입니다. 키트의 지시문은 `AGENTS.md`이고, Claude Code는 키트에 들어 있는 `CLAUDE.md`를 통해 같은 내용을 읽습니다. Skills를 Claude Code에 설치할 필요는 없습니다(요청할 때마다 키트의 `skills/` 안을 직접 읽습니다).
 
@@ -53,9 +53,9 @@ Claude Code에는 이미지를 만드는 기능이 없기 때문에, 처음 실�
 
 ## 4. 실행하기
 
-- 압축을 푼 폴더의 `start-windows.cmd`(Windows) 또는 `start-mac.command`(macOS)를 더블클릭합니다. 앱이 시작되고 브라우저에서 `http://127.0.0.1:8766/app/`이 열립니다.
+- 압축을 푼 폴더의 `start-windows.cmd`(Windows) 또는 `start-mac.command`(macOS)를 더블클릭합니다. 앱이 시작되고 브라우저에서 열립니다.
   - 이미 실행 중이면 두 번째를 띄우지 않고 같은 앱을 엽니다.
-  - 8766번을 다른 앱이 쓰고 있으면 8767번부터 차례로 비어 있는 번호를 씁니다.
+  - 기본 포트를 다른 앱이 쓰고 있으면 다음 빈 번호를 씁니다.
   - Node.js가 없거나 22보다 오래되었으면 그 사실을 표시하고 멈춥니다.
   - 함께 열리는 창을 닫으면 앱도 종료됩니다.
 - **macOS의 경우**: 내려받은 ZIP에서 푼 `start-mac.command`는 처음에 "개발자를 확인할 수 없음"으로 막힐 수 있습니다. Finder에서 오른쪽 클릭(Control+클릭) → "열기"로 엽니다. 그래도 열리지 않으면 터미널에서 `chmod +x start-mac.command`를 실행한 뒤 다시 엽니다.

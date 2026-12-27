@@ -125,6 +125,6 @@
 
 ![설정 창](images/ko/settings.jpg)
 
-캐릭터는 자동으로 저장됩니다. 저장 위치는 Windows가 `%APPDATA%\Charakuru\characters`, macOS가 `~/Library/Application Support/Charakuru/characters`입니다.
+캐릭터는 자동으로 저장됩니다. 저장 위치는 앱 전용 저장 폴더입니다.
 
 잘 안 될 때는 README의 "[참고 사항](../README.ko.md#참고-사항)"을 봐 주세요.

@@ -125,6 +125,6 @@
 
 ![設定の窓](images/ja/settings.jpg)
 
-キャラクターは自動で保存されます。保存場所は Windows が `%APPDATA%\Charakuru\characters`、macOS が `~/Library/Application Support/Charakuru/characters` です。
+キャラクターは自動で保存されます。保存場所はアプリ専用のフォルダです。
 
 うまくいかないときは、README の「[補足](../README.ja.md#補足)」を見てください。

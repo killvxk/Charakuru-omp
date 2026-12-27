@@ -1,6 +1,6 @@
 # Setup: using Codex
 
-[日本語](setup-codex.ja.md) · [한국어](setup-codex.ko.md) · [简体中文](setup-codex.zh-CN.md) · [Using Claude Code instead](setup-claude.md) · [README](../README.md)
+[日本語](setup-codex.ja.md) · [한국어](setup-codex.ko.md) · [简体中文](setup-codex.zh-CN.md) · [Using Claude Code instead](setup-claude.md) · [Using omp instead](setup-omp.md) · [README](../README.md)
 
 How to get ready to use Charakuru with Codex. Codex reads the kit's `AGENTS.md`. You do not need to install the Skills into Codex: each request reads them directly from the kit's `skills/` folder.
 
@@ -35,13 +35,13 @@ Making, splitting, texturing and rigging the models all go through the Tripo Stu
 
 ## 3. How images are made
 
-Codex makes the images with its built-in image generation. Nothing else is needed (the app's "How images are made" choice is only for Claude).
+Codex makes the images with its built-in image generation. Nothing else is needed (the app's "How images are made" choice is only for Claude; omp also uses its own image generation).
 
 ## 4. Start the app
 
-- Double-click `start-windows.cmd` (Windows) or `start-mac.command` (macOS) in the extracted folder. The app starts and `http://127.0.0.1:8766/app/` opens in your browser.
+- Double-click `start-windows.cmd` (Windows) or `start-mac.command` (macOS) in the extracted folder. The app starts and opens in your browser.
   - If it is already running, the same app opens instead of a second one.
-  - If port 8766 is used by another application, the next free port from 8767 is used.
+  - If the default port is used by another application, the next free port is used.
   - If Node.js is missing or older than 22, the launcher says so and stops.
   - Closing the window that opens with it stops the app.
 - **On macOS**: `start-mac.command` extracted from a downloaded ZIP may be blocked the first time ("cannot verify the developer"). In Finder, right-click (Control-click) → **Open**. If it still does not open, run `chmod +x start-mac.command` in Terminal and open it again.

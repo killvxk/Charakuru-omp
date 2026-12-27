@@ -1,6 +1,6 @@
 # 準備：Codex で使う
 
-[English](setup-codex.md) · [한국어](setup-codex.ko.md) · [简体中文](setup-codex.zh-CN.md) · [Claude Code で使う場合](setup-claude.ja.md) · [README](../README.ja.md)
+[English](setup-codex.md) · [한국어](setup-codex.ko.md) · [简体中文](setup-codex.zh-CN.md) · [Claude Code で使う場合](setup-claude.ja.md) · [omp で使う場合](setup-omp.ja.md) · [README](../README.ja.md)
 
 きゃらくるを Codex で使うための準備です。Codex はキットの `AGENTS.md` を読みます。Skills を Codex に入れる作業はいりません（依頼のたびに、キットの `skills/` の中を直接読みます）。
 
@@ -35,13 +35,13 @@
 
 ## 3. 画像の作り方
 
-Codex は内蔵の画像生成で画像を作ります。追加の準備はいりません（アプリの「画像の作り方」は Claude のときだけ選びます）。
+Codex は内蔵の画像生成で画像を作ります。追加の準備はいりません（アプリの「画像の作り方」は Claude のときだけ選びます。omp も自分の画像生成を使います）。
 
 ## 4. 起動する
 
-- 展開したフォルダの `start-windows.cmd`（Windows）か `start-mac.command`（macOS）をダブルクリックします。アプリが起動し、ブラウザで `http://127.0.0.1:8766/app/` が開きます。
+- 展開したフォルダの `start-windows.cmd`（Windows）か `start-mac.command`（macOS）をダブルクリックします。アプリが起動し、ブラウザで開きます。
   - すでに起動しているときは、2つ目を立てずに同じアプリを開きます。
-  - 8766 番がほかのアプリで使われているときは、8767 番から順に空いている番号を使います。
+  - 既定のポートがほかのアプリで使われているときは、次の空いている番号を使います。
   - Node.js がない、または 22 より古いときは、その旨を表示して止まります。
   - 一緒に開くウィンドウを閉じると、アプリも終わります。
 - **macOS の場合**：ダウンロードした ZIP から展開した `start-mac.command` は、初回に「開発元を確認できない」と止められることがあります。Finder で右クリック（Control＋クリック）→「開く」で開きます。開けないときは、ターミナルで `chmod +x start-mac.command` を実行してから開き直します。

@@ -125,6 +125,6 @@ The gear at the top right of the home screen opens the settings: language and th
 
 ![The settings](images/en/settings.jpg)
 
-Characters are saved automatically, in `%APPDATA%\Charakuru\characters` on Windows and `~/Library/Application Support/Charakuru/characters` on macOS.
+Characters are saved automatically in the app's storage folder.
 
 If something does not work, see [Notes](../README.md#notes) in the README.

@@ -6,9 +6,9 @@
 
 [Releases](https://github.com/nanocle/Charakuru/releases)の専用配布ZIPを使います。GitHubの自動生成Source codeアーカイブとは別です。書込み可能な任意のフォルダへ展開し、ファイルをまとめて保管してください。
 
-Node.js 22以上とデスクトップのChromium系ブラウザを用意します。Codexで展開したフォルダを開き、ルートの `AGENTS.md` を読んで起動を手伝うよう依頼してください。このファイルにキット全体の準備をまとめ、制作工程の9つのSkillsで制作を進めます。
+Node.js 22以上とデスクトップのChromium系ブラウザを用意します。Claude Code・Codex・omp のいずれかで展開したフォルダを開き、ルートの `AGENTS.md` を読んで起動を手伝うよう依頼してください。このファイルにキット全体の準備をまとめ、制作工程の9つのSkillsで制作を進めます。準備：[Claude Code](setup-claude.ja.md) ／ [Codex](setup-codex.ja.md) ／ [omp](setup-omp.ja.md)。
 
-エージェントがローカルアプリを起動します。自分で起動する場合は、展開したフォルダで `npm start` を実行し、表示されたローカルURLを開きます。通常起動に `npm install` は不要です。
+エージェントがローカルアプリを起動します。自分で起動する場合は、展開したフォルダで `npm start` を実行し、表示されたURLを開きます。通常起動に `npm install` は不要です。
 
 素材やモデルの制作には、対応する画像生成機能、Tripoへログインしたブラウザ、Blender、Blender MCP、VRM Add-on for Blenderも必要です。それぞれのアカウント・利用条件・料金は別です。
 

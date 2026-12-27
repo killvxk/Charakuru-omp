@@ -125,6 +125,6 @@
 
 ![设置窗口](images/zh-CN/settings.jpg)
 
-角色会自动保存。保存位置在 Windows 上是 `%APPDATA%\Charakuru\characters`，在 macOS 上是 `~/Library/Application Support/Charakuru/characters`。
+角色会自动保存在应用专用的保存文件夹中。
 
 遇到问题时，请看 README 中的“[补充说明](../README.zh-CN.md#补充说明)”。

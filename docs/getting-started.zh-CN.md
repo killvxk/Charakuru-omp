@@ -4,7 +4,7 @@
 
 从 [Releases](https://github.com/nanocle/Charakuru/releases) 下载专用套件 ZIP，解压到可写文件夹，不要用 GitHub 自动生成的 Source code ZIP 代替。安装 Node.js 22 或更新版本，准备桌面 Chromium 浏览器。
 
-在 Codex 中打开解压目录，请 Agent 阅读根目录 `AGENTS.md`，并用简体中文帮助启动。也可自行执行 `npm start`，打开显示的本地地址；无需 `npm install`。在设置中选择“简体中文”。
+在 Claude Code、Codex 或 omp 中打开解压目录，请 Agent 阅读根目录 `AGENTS.md`，并用简体中文帮助启动。也可自行执行 `npm start`，打开显示的地址；无需 `npm install`。在设置中选择“简体中文”。准备：[Claude Code](setup-claude.zh-CN.md) ／ [Codex](setup-codex.zh-CN.md) ／ [omp](setup-omp.zh-CN.md)。
 
 制作还需图片生成、已登录 Tripo 的可控浏览器、Blender 5.2、Blender MCP、VRM Add-on。外部账户、条款和费用分别管理。
 

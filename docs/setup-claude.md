@@ -1,6 +1,6 @@
 # Setup: using Claude Code
 
-[日本語](setup-claude.ja.md) · [한국어](setup-claude.ko.md) · [简体中文](setup-claude.zh-CN.md) · [Using Codex instead](setup-codex.md) · [README](../README.md)
+[日本語](setup-claude.ja.md) · [한국어](setup-claude.ko.md) · [简体中文](setup-claude.zh-CN.md) · [Using Codex instead](setup-codex.md) · [Using omp instead](setup-omp.md) · [README](../README.md)
 
 How to get ready to use Charakuru with Claude Code. The kit's instructions are in `AGENTS.md`; Claude Code reads the same text through the bundled `CLAUDE.md`. You do not need to install the Skills into Claude Code: each request reads them directly from the kit's `skills/` folder.
 
@@ -53,9 +53,9 @@ For **Use Tripo image generation**:
 
 ## 4. Start the app
 
-- Double-click `start-windows.cmd` (Windows) or `start-mac.command` (macOS) in the extracted folder. The app starts and `http://127.0.0.1:8766/app/` opens in your browser.
+- Double-click `start-windows.cmd` (Windows) or `start-mac.command` (macOS) in the extracted folder. The app starts and opens in your browser.
   - If it is already running, the same app opens instead of a second one.
-  - If port 8766 is used by another application, the next free port from 8767 is used.
+  - If the default port is used by another application, the next free port is used.
   - If Node.js is missing or older than 22, the launcher says so and stops.
   - Closing the window that opens with it stops the app.
 - **On macOS**: `start-mac.command` extracted from a downloaded ZIP may be blocked the first time ("cannot verify the developer"). In Finder, right-click (Control-click) → **Open**. If it still does not open, run `chmod +x start-mac.command` in Terminal and open it again.

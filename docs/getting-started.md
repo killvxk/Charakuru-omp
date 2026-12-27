@@ -6,9 +6,9 @@
 
 Use the dedicated distribution ZIP from [Releases](https://github.com/nanocle/Charakuru/releases), rather than GitHub's automatically generated Source code archive. Extract it into any writable folder and keep its files together.
 
-Prepare Node.js 22 or later and a desktop Chromium-based browser. Open the extracted folder in Codex and ask it to read the root `AGENTS.md` and help you start. That file contains setup guidance for the whole kit; nine Skills handle the production workflow.
+Prepare Node.js 22 or later and a desktop Chromium-based browser. Open the extracted folder in Claude Code, Codex or omp and ask it to read the root `AGENTS.md` and help you start. That file contains setup guidance for the whole kit; nine Skills handle the production workflow. Setup: [Claude Code](setup-claude.md) / [Codex](setup-codex.md) / [omp](setup-omp.md).
 
-The agent starts the local app. You can also run `npm start` in the extracted folder and open the displayed local URL. Normal startup does not require `npm install`.
+The agent starts the local app. You can also run `npm start` in the extracted folder and open the displayed URL. Normal startup does not require `npm install`.
 
 Image production and model production also need the applicable image-generation tools, a signed-in Tripo browser, Blender, Blender MCP and VRM Add-on for Blender. Their accounts, terms and fees are separate.
 

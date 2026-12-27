@@ -19,7 +19,7 @@
 <p align="center">
   <img alt="version" src="https://img.shields.io/badge/version-2.0.0-22d3ee">
   <img alt="output" src="https://img.shields.io/badge/output-VRM%201.0-a78bfa">
-  <img alt="agent" src="https://img.shields.io/badge/agent-Claude%20Code%20%7C%20Codex-f97316">
+  <img alt="agent" src="https://img.shields.io/badge/agent-Claude%20Code%20%7C%20Codex%20%7C%20omp-f97316">
   <img alt="license" src="https://img.shields.io/badge/license-source--available-64748b">
 </p>
 
@@ -33,7 +33,7 @@
 
 ## What is Charakuru
 
-Charakuru is a kit for making a VRM 1.0 avatar from one full-body image of a character. It consists of a production app that you start on your PC and use in the browser, and production procedures (Skills) that an AI agent (Claude Code or Codex) uses.
+Charakuru is a kit for making a VRM 1.0 avatar from one full-body image of a character. It consists of a production app that you start on your PC and use in the browser, and production procedures (Skills) that an AI agent (Claude Code, Codex or omp) uses.
 
 Production is divided into seven steps. The agent follows the Skills to generate the images, make the 3D models with Tripo, assemble the model, set up the bones and swaying parts, and create the expressions. You check the result of each step in the app, tell the agent what to fix, and request the next step.
 
@@ -92,7 +92,7 @@ After the model is finished, you can export the VRM or request touch-ups to colo
 | | |
 | --- | --- |
 | 💻 PC | Windows or macOS |
-| 🤖 Agent | Claude Code or Codex |
+| 🤖 Agent | Claude Code, Codex or omp |
 | 🧊 Tripo Studio account | Tripo credits are used to generate the 3D models |
 | 🖼️ Image | A full-body image of a character you like, which you have the right to use (PNG, JPEG or WebP) |
 
@@ -107,7 +107,7 @@ The agent checks for and prepares what the app needs to run: Node.js, Blender, V
 >
 > <a href="https://tripo.pxf.io/ZVeGLR?p.invite_code=IVLLEH"><img alt="Sign up with the invite link" src="https://img.shields.io/badge/Sign%20up%20with%20the%20invite%20link-Tripo%20Studio-facc15?style=for-the-badge"></a>
 
-1. Ask Claude Code or Codex as follows.
+1. Ask Claude Code, Codex or omp as follows.
 
    ```text
    Set up the kit from https://github.com/nanocle/Charakuru and start the app.
@@ -121,22 +121,22 @@ The agent checks for and prepares what the app needs to run: Node.js, Blender, V
 <summary><b>For agents: setting up the kit</b></summary>
 
 1. Download the latest `charakuru-<version>-….zip` from [Releases](https://github.com/nanocle/Charakuru/releases). The "Source code" ZIP that GitHub adds automatically does not contain the kit.
-2. Extract it to a short path outside synced folders (OneDrive, Dropbox, iCloud Drive and so on), for example `C:\charakuru` or `~/charakuru`.
+2. Extract it to a short path outside synced folders (OneDrive, Dropbox, iCloud Drive and so on).
 3. Check for the following. If anything needs to be installed, get the user's permission first.
    - Node.js 22 or later
    - Blender 5.2 or later and VRM Add-on for Blender
    - Tripo Studio MCP (the user signs in)
    - For Claude Code, Claude in Chrome (used for image generation in Tripo Studio)
 
-   Details: [Setting up Claude Code](docs/setup-claude.md) / [Setting up Codex](docs/setup-codex.md)
-4. Start the app with `start-windows.cmd` (Windows) or `start-mac.command` (macOS), or by running `npm start` in the kit folder. The app opens at `http://127.0.0.1:8766/app/`. Do not close the window that opens when it starts.
+   Details: [Setting up Claude Code](docs/setup-claude.md) / [Setting up Codex](docs/setup-codex.md) / [Setting up omp](docs/setup-omp.md)
+4. Start the app with `start-windows.cmd` (Windows) or `start-mac.command` (macOS), or by running `npm start` in the kit folder. The app opens in your browser. Do not close the window that opens when it starts.
 5. Read `AGENTS.md` in the kit folder. Then tell the user to load an image with "New" in the app. After that, requests come from the user as request text copied from the app.
 
 </details>
 
 ## Making requests
 
-Clicking the request button at the bottom right of each step (such as "Request the images") shows the request text. Click "Copy the request", then paste it into the Claude Code or Codex chat and send it. You can also add to the request text.
+Clicking the request button at the bottom right of each step (such as "Request the images") shows the request text. Click "Copy the request", then paste it into the Claude Code, Codex or omp chat and send it. You can also add to the request text.
 
 While the agent is working, the right side of the app shows the work steps and progress. When the work is done, the app switches to the screen for the next step. To stop partway, click "Stop the work"; the step goes back to where it was before the request. One character can be worked on at a time.
 
@@ -158,7 +158,7 @@ The Tripo official Discord has a category for Charakuru. You can use it to ask q
 
 ## Notes
 
-- **Storage location**: Characters are saved automatically outside the kit folder and remain when you replace the kit with a newer version. The folder is `%APPDATA%\Charakuru\characters` on Windows and `~/Library/Application Support/Charakuru/characters` on macOS. Deleted characters are moved to the trash (`.trash`) inside this folder.
+- **Storage location**: Characters are saved automatically outside the kit folder and remain when you replace the kit with a newer version. The app keeps them in its own per-user folder on Windows and macOS. Deleted characters are moved to the trash (`.trash`) inside this folder.
 - **Kit location**: If the kit is placed in a synced folder or under a long path, files may fail to open and the work may fail.
 - **Antivirus software**: If the launcher or Blender is stopped, check the quarantine list of your antivirus software.
 - How the expressions are made is described in detail in [Expression authoring](docs/expression-authoring.ja.md) (Japanese).
@@ -246,7 +246,7 @@ What you can do on each screen.
     <td width="50%" valign="top">
       <img src="docs/images/readme/en/settings.jpg" alt="The Settings screen" width="100%"><br>
       <b>Settings</b><br>
-      Switches the language (Japanese, English, Korean, Simplified Chinese), the theme (light, dark), the agent (Claude, Codex) and how images are made (Tripo image generation or your own image generation). The storage location of the characters is also shown here. Readability depends on the character's colours, so switch the theme if the screen is hard to see.
+      Switches the language (Japanese, English, Korean, Simplified Chinese), the theme (light, dark), the agent (Claude, Codex, omp) and how images are made (Tripo image generation or your own image generation). The storage location of the characters is also shown here. Readability depends on the character's colours, so switch the theme if the screen is hard to see.
     </td>
     <td width="50%" valign="top"></td>
   </tr>

@@ -19,7 +19,7 @@
 <p align="center">
   <img alt="版本" src="https://img.shields.io/badge/version-2.0.0-22d3ee">
   <img alt="输出格式" src="https://img.shields.io/badge/output-VRM%201.0-a78bfa">
-  <img alt="智能体" src="https://img.shields.io/badge/agent-Claude%20Code%20%7C%20Codex-f97316">
+  <img alt="智能体" src="https://img.shields.io/badge/agent-Claude%20Code%20%7C%20Codex%20%7C%20omp-f97316">
   <img alt="许可" src="https://img.shields.io/badge/license-source--available-64748b">
 </p>
 
@@ -33,7 +33,7 @@
 
 ## Charakuru 是什么
 
-Charakuru 是一个从一张角色全身图制作 VRM 1.0 虚拟形象的套件。它由两部分组成：在电脑上启动、在浏览器中操作的制作应用，以及供 AI 智能体（Claude Code 或 Codex）使用的制作步骤（Skills）。
+Charakuru 是一个从一张角色全身图制作 VRM 1.0 虚拟形象的套件。它由两部分组成：在电脑上启动、在浏览器中操作的制作应用，以及供 AI 智能体（Claude Code、Codex 或 omp）使用的制作步骤（Skills）。
 
 制作分为 7 个步骤。生成图像、用 Tripo 制作 3D 模型、组装、设置骨骼和摆动部位、制作表情，由智能体按照 Skills 进行。用户在应用中查看每个步骤的结果，说明需要修改的地方，并请求进入下一个步骤。
 
@@ -92,7 +92,7 @@ Charakuru 是一个从一张角色全身图制作 VRM 1.0 虚拟形象的套件�
 | | |
 | --- | --- |
 | 💻 电脑 | Windows 或 macOS |
-| 🤖 智能体 | Claude Code 或 Codex |
+| 🤖 智能体 | Claude Code、Codex 或 omp |
 | 🧊 Tripo Studio 账号 | 生成 3D 模型时使用 Tripo 的积分 |
 | 🖼️ 图像 | 你有权使用的、画有喜欢的角色全身的图像（PNG、JPEG、WebP） |
 
@@ -107,7 +107,7 @@ Charakuru 是一个从一张角色全身图制作 VRM 1.0 虚拟形象的套件�
 >
 > <a href="https://tripo.pxf.io/ZVeGLR?p.invite_code=IVLLEH"><img alt="通过邀请链接注册" src="https://img.shields.io/badge/%E9%80%9A%E8%BF%87%E9%82%80%E8%AF%B7%E9%93%BE%E6%8E%A5%E6%B3%A8%E5%86%8C-Tripo%20Studio-facc15?style=for-the-badge"></a>
 
-1. 向 Claude Code 或 Codex 发出如下请求。
+1. 向 Claude Code、Codex 或 omp 发出如下请求。
 
    ```text
    请准备 https://github.com/nanocle/Charakuru 的套件，并启动应用。
@@ -121,22 +121,22 @@ Charakuru 是一个从一张角色全身图制作 VRM 1.0 虚拟形象的套件�
 <summary><b>面向智能体：准备套件</b></summary>
 
 1. 从 [Releases](https://github.com/nanocle/Charakuru/releases) 下载最新的 `charakuru-<版本>-….zip`。GitHub 自动附带的“Source code”ZIP 中不包含套件。
-2. 解压到同步文件夹（OneDrive、Dropbox、iCloud Drive 等）以外的较短路径（例：`C:\charakuru`、`~/charakuru`）。
+2. 解压到同步文件夹（OneDrive、Dropbox、iCloud Drive 等）以外的较短路径。
 3. 检查以下各项。需要安装时，先征得用户许可。
    - Node.js 22 或更新版本
    - Blender 5.2 或更新版本，以及 VRM Add-on for Blender
    - Tripo Studio MCP（由用户登录）
    - 使用 Claude Code 时需要 Claude in Chrome（用于在 Tripo Studio 中生成图像）
 
-   详情：[准备 Claude Code](docs/setup-claude.zh-CN.md) ／ [准备 Codex](docs/setup-codex.zh-CN.md)
-4. 运行 `start-windows.cmd`（Windows）或 `start-mac.command`（macOS），或在套件文件夹中运行 `npm start`，启动应用。应用在 `http://127.0.0.1:8766/app/` 打开。不要关闭启动后的窗口。
+   详情：[准备 Claude Code](docs/setup-claude.zh-CN.md) ／ [准备 Codex](docs/setup-codex.zh-CN.md) ／ [准备 omp](docs/setup-omp.zh-CN.md)
+4. 运行 `start-windows.cmd`（Windows）或 `start-mac.command`（macOS），或在套件文件夹中运行 `npm start`，启动应用。应用会在浏览器中打开。不要关闭启动后的窗口。
 5. 阅读套件文件夹中的 `AGENTS.md`。然后告诉用户在应用中点击“新建”载入图像。之后的请求会由用户以应用复制的请求文本发来。
 
 </details>
 
 ## 如何发出请求
 
-点击各步骤右下角的请求按钮（例如“请求制作图像”），会显示请求文本。点击“复制请求文本”，粘贴到 Claude Code 或 Codex 的聊天中发送。也可以在请求文本中补充内容。
+点击各步骤右下角的请求按钮（例如“请求制作图像”），会显示请求文本。点击“复制请求文本”，粘贴到 Claude Code、Codex 或 omp 的聊天中发送。也可以在请求文本中补充内容。
 
 智能体工作期间，应用右侧会显示工作流程和进度。工作结束后，应用会切换到下一个步骤的画面。中途停止时点击“中止工作”，会回到这个步骤发出请求之前。同一时间只能处理一个角色。
 
@@ -158,7 +158,7 @@ Tripo 官方 Discord 中有 Charakuru 专属分类，可以用来提问使用方
 
 ## 补充说明
 
-- **保存位置**：角色会自动保存在套件文件夹之外，把套件换成新版本后也会保留。Windows 为 `%APPDATA%\Charakuru\characters`，macOS 为 `~/Library/Application Support/Charakuru/characters`。删除的角色会移到其中的回收站（`.trash`）。
+- **保存位置**：角色会自动保存在套件文件夹之外，把套件换成新版本后也会保留。Windows 和 macOS 都使用应用专用的保存文件夹。删除的角色会移到其中的回收站（`.trash`）。
 - **套件的位置**：把套件放在同步文件夹或较长的路径中时，可能因无法打开文件而导致工作失败。
 - **杀毒软件**：如果启动文件或 Blender 的运行被拦截，请查看杀毒软件的隔离列表。
 - 表情制作方法的详情见[表情的制作](docs/expression-authoring.ja.md)（日语）。
@@ -246,7 +246,7 @@ Charakuru 是仍在开发中的套件。无法顺利完成的步骤或改进建�
     <td width="50%" valign="top">
       <img src="docs/images/readme/en/settings.jpg" alt="设置画面" width="100%"><br>
       <b>设置</b><br>
-      切换语言（日语、英语、韩语、简体中文）、主题（浅色、深色）、使用的智能体（Claude、Codex）和图像生成方式（Tripo 的图像生成、自己的图像生成）。也可以在这里查看角色的保存位置。角色的颜色会影响画面的易读性，看不清时请切换主题。
+      切换语言（日语、英语、韩语、简体中文）、主题（浅色、深色）、使用的智能体（Claude、Codex、omp）和图像生成方式（Tripo 的图像生成、自己的图像生成）。也可以在这里查看角色的保存位置。角色的颜色会影响画面的易读性，看不清时请切换主题。
     </td>
     <td width="50%" valign="top"></td>
   </tr>

@@ -19,7 +19,7 @@
 <p align="center">
   <img alt="version" src="https://img.shields.io/badge/version-2.0.0-22d3ee">
   <img alt="output" src="https://img.shields.io/badge/output-VRM%201.0-a78bfa">
-  <img alt="agent" src="https://img.shields.io/badge/agent-Claude%20Code%20%7C%20Codex-f97316">
+  <img alt="agent" src="https://img.shields.io/badge/agent-Claude%20Code%20%7C%20Codex%20%7C%20omp-f97316">
   <img alt="license" src="https://img.shields.io/badge/license-source--available-64748b">
 </p>
 
@@ -33,7 +33,7 @@
 
 ## Charakuru란
 
-Charakuru는 캐릭터 전신 이미지 한 장으로 VRM 1.0 아바타를 제작하기 위한 키트입니다. PC에서 실행하고 브라우저에서 조작하는 제작 앱과, AI 에이전트(Claude Code 또는 Codex)가 사용하는 제작 절차(Skills)로 구성되어 있습니다.
+Charakuru는 캐릭터 전신 이미지 한 장으로 VRM 1.0 아바타를 제작하기 위한 키트입니다. PC에서 실행하고 브라우저에서 조작하는 제작 앱과, AI 에이전트(Claude Code, Codex 또는 omp)가 사용하는 제작 절차(Skills)로 구성되어 있습니다.
 
 제작은 7개 단계로 나뉩니다. 이미지 생성, Tripo를 이용한 3D 모델화, 조립, 뼈대와 흔들림 부위 설정, 표정 제작은 에이전트가 Skills에 따라 진행합니다. 사용자는 앱에서 각 단계의 결과를 확인하고, 수정할 점을 전달한 뒤 다음 단계를 요청합니다.
 
@@ -92,7 +92,7 @@ Charakuru는 캐릭터 전신 이미지 한 장으로 VRM 1.0 아바타를 제�
 | | |
 | --- | --- |
 | 💻 PC | Windows 또는 macOS |
-| 🤖 에이전트 | Claude Code 또는 Codex |
+| 🤖 에이전트 | Claude Code, Codex 또는 omp |
 | 🧊 Tripo Studio 계정 | 3D 모델 생성에 Tripo 크레딧을 사용합니다 |
 | 🖼️ 이미지 | 사용 권한이 있는, 원하는 캐릭터의 전신이 담긴 이미지(PNG·JPEG·WebP) |
 
@@ -107,7 +107,7 @@ Charakuru는 캐릭터 전신 이미지 한 장으로 VRM 1.0 아바타를 제�
 >
 > <a href="https://tripo.pxf.io/ZVeGLR?p.invite_code=IVLLEH"><img alt="초대 링크로 가입하기" src="https://img.shields.io/badge/%EC%B4%88%EB%8C%80%20%EB%A7%81%ED%81%AC%EB%A1%9C%20%EA%B0%80%EC%9E%85%ED%95%98%EA%B8%B0-Tripo%20Studio-facc15?style=for-the-badge"></a>
 
-1. Claude Code 또는 Codex에 다음과 같이 요청합니다.
+1. Claude Code, Codex 또는 omp에 다음과 같이 요청합니다.
 
    ```text
    https://github.com/nanocle/Charakuru 의 키트를 준비하고 앱을 실행해 주세요.
@@ -121,22 +121,22 @@ Charakuru는 캐릭터 전신 이미지 한 장으로 VRM 1.0 아바타를 제�
 <summary><b>에이전트용: 키트 준비</b></summary>
 
 1. [Releases](https://github.com/nanocle/Charakuru/releases)에서 최신 `charakuru-<버전>-….zip`을 다운로드합니다. GitHub가 자동으로 붙이는 "Source code" ZIP에는 키트가 들어 있지 않습니다.
-2. 동기화 폴더(OneDrive·Dropbox·iCloud Drive 등) 밖의 짧은 경로에 압축을 풉니다(예: `C:\charakuru`, `~/charakuru`).
+2. 동기화 폴더(OneDrive·Dropbox·iCloud Drive 등) 밖의 짧은 경로에 압축을 풉니다.
 3. 다음 항목을 확인합니다. 설치가 필요하면 먼저 사용자의 허락을 받습니다.
    - Node.js 22 이상
    - Blender 5.2 이상과 VRM Add-on for Blender
    - Tripo Studio MCP(로그인은 사용자가 합니다)
    - Claude Code의 경우 Claude in Chrome(Tripo Studio에서 이미지를 생성할 때 사용합니다)
 
-   자세히: [Claude Code 준비](docs/setup-claude.ko.md) / [Codex 준비](docs/setup-codex.ko.md)
-4. `start-windows.cmd`(Windows) 또는 `start-mac.command`(macOS)를 실행하거나, 키트 폴더에서 `npm start`를 실행해 앱을 시작합니다. 앱은 `http://127.0.0.1:8766/app/`에서 열립니다. 실행된 창은 닫지 않습니다.
+   자세히: [Claude Code 준비](docs/setup-claude.ko.md) / [Codex 준비](docs/setup-codex.ko.md) / [omp 준비](docs/setup-omp.ko.md)
+4. `start-windows.cmd`(Windows) 또는 `start-mac.command`(macOS)를 실행하거나, 키트 폴더에서 `npm start`를 실행해 앱을 시작합니다. 앱은 브라우저에서 열립니다. 실행된 창은 닫지 않습니다.
 5. 키트 폴더의 `AGENTS.md`를 읽습니다. 그다음 앱의 "새로 만들기"에서 이미지를 불러오도록 사용자에게 안내합니다. 이후의 요청은 앱이 복사한 요청문으로 사용자에게서 전달됩니다.
 
 </details>
 
 ## 요청하는 방법
 
-각 단계 오른쪽 아래에 있는 요청 버튼(예: "이미지 제작 요청")을 누르면 요청문이 표시됩니다. "요청문 복사"를 누르고, Claude Code 또는 Codex 채팅에 붙여넣어 보냅니다. 요청문에 내용을 덧붙일 수도 있습니다.
+각 단계 오른쪽 아래에 있는 요청 버튼(예: "이미지 제작 요청")을 누르면 요청문이 표시됩니다. "요청문 복사"를 누르고, Claude Code, Codex 또는 omp 채팅에 붙여넣어 보냅니다. 요청문에 내용을 덧붙일 수도 있습니다.
 
 에이전트가 작업하는 동안에는 앱 오른쪽에 작업 흐름과 진행 상황이 표시됩니다. 작업이 끝나면 앱은 다음 단계 화면으로 바뀝니다. 도중에 멈출 때는 "작업 중단"을 누릅니다. 그 단계의 요청 전으로 돌아갑니다. 동시에 작업할 수 있는 캐릭터는 하나입니다.
 
@@ -158,7 +158,7 @@ Tripo 공식 Discord에 Charakuru 전용 카테고리가 있습니다. 사용법
 
 ## 참고 사항
 
-- **저장 위치**: 캐릭터는 키트 폴더 밖에 자동으로 저장되며, 키트를 새 버전으로 바꿔도 남아 있습니다. Windows는 `%APPDATA%\Charakuru\characters`, macOS는 `~/Library/Application Support/Charakuru/characters`입니다. 삭제한 캐릭터는 이 안의 휴지통(`.trash`)으로 옮겨집니다.
+- **저장 위치**: 캐릭터는 키트 폴더 밖에 자동으로 저장되며, 키트를 새 버전으로 바꿔도 남아 있습니다. Windows와 macOS 모두 앱 전용 저장 폴더를 사용합니다. 삭제한 캐릭터는 이 안의 휴지통(`.trash`)으로 옮겨집니다.
 - **키트 위치**: 동기화 폴더나 긴 경로에 키트를 두면 파일을 열지 못해 작업이 실패할 수 있습니다.
 - **백신 프로그램**: 실행 파일이나 Blender의 동작이 차단된 경우에는 백신 프로그램의 격리 목록을 확인해 주세요.
 - 표정 제작 방법의 자세한 내용은 [표정 제작(일본어)](docs/expression-authoring.ja.md)에 있습니다.
@@ -246,7 +246,7 @@ Charakuru는 개발 중인 키트입니다. 잘 되지 않은 단계나 개선 �
     <td width="50%" valign="top">
       <img src="docs/images/readme/en/settings.jpg" alt="설정 화면" width="100%"><br>
       <b>설정</b><br>
-      언어(일본어·영어·한국어·중국어 간체), 테마(라이트·다크), 사용할 에이전트(Claude·Codex), 이미지 만드는 방법(Tripo 이미지 생성·내 이미지 생성)을 바꿉니다. 캐릭터 저장 위치도 여기서 확인할 수 있습니다. 캐릭터 색에 따라 보기 편한 정도가 달라지므로, 보기 어려울 때는 테마를 바꿔 주세요.
+      언어(일본어·영어·한국어·중국어 간체), 테마(라이트·다크), 사용할 에이전트(Claude·Codex·omp), 이미지 만드는 방법(Tripo 이미지 생성·내 이미지 생성)을 바꿉니다. 캐릭터 저장 위치도 여기서 확인할 수 있습니다. 캐릭터 색에 따라 보기 편한 정도가 달라지므로, 보기 어려울 때는 테마를 바꿔 주세요.
     </td>
     <td width="50%" valign="top"></td>
   </tr>
