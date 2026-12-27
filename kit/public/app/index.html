@@ -1,0 +1,17 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>きゃらくる</title><link rel="icon" type="image/svg+xml" href="../brand/logo.svg">
+<script>try{document.documentElement.dataset.theme=localStorage.getItem('charakuru-theme')==='dark'?'dark':'light';}catch{document.documentElement.dataset.theme='light';}</script>
+<script type="importmap">{"imports":{"three":"../vendor/three.module.js"}}</script>
+<link rel="stylesheet" href="./app.css"></head><body>
+<div class="under" id="under"></div>
+<canvas id="view" aria-hidden="true"></canvas>
+<div class="app" id="app">
+<div class="stage-ui" id="stageUi" hidden>
+ <div class="vp-over" id="vpOver"></div>
+ <div class="gz"><canvas id="gizmo" width="184" height="184"></canvas><button class="ib" id="fitBtn"></button></div>
+</div>
+<div class="ui" id="ui"><div id="uiTop"></div><div id="uiLock"></div><div id="uiModal"></div></div>
+<div class="toast glass" id="toast" hidden></div>
+<div class="tip" id="tip" hidden><b></b><span></span></div>
+<div class="loading" id="loading"><div class="box"><span class="spin"></span><span id="loadMsg"></span></div></div>
+</div>
+<script type="module" src="./main.mjs"></script></body></html>

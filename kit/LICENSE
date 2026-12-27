@@ -1,0 +1,150 @@
+Charakuru Source-Available License and Terms of Use
+Version 2.0 — 2026-12-06
+
+Copyright (c) 2026 Nano (ナノ)
+All rights reserved except as expressly granted below.
+
+This is a custom source-available license. It is not an open-source license
+and not the MIT License.
+
+1. Definitions
+
+"Kit" means the application code, scripts, Skills (including their
+instructions and reference text), documentation, and bundled assets supplied
+with this License as Charakuru (きゃらくる), also previously named AI Character
+Modeling Kit, ELYTH Avatar Kit, or Chara Kit, including copies and
+modifications of them. It does not include the third-party components in
+Section 7.
+
+"Licensor" means the copyright holder of the Kit. Nano is the contact.
+
+"You" means the individual using the Kit, or the business or organization on
+whose behalf it is used. An employee or contractor working for an organization
+is assessed as that organization.
+
+"Business Use" means use in a business, professional practice, or an
+organization's operations, including commissioned work and selling models.
+
+"Outputs" means the models, textures, images, animations, videos, and project
+data You make with the Kit.
+
+2. Free use
+
+You may download, install, run, privately copy, read, and modify the Kit free
+of charge, for personal use and for Business Use, unless Section 3 applies.
+
+This includes letting AI agents and services (such as Claude Code, Codex,
+Tripo, and Blender), and staff or contractors working for You, use copies of
+the Kit only to carry out Your work. It also includes running the Kit on
+computers or servers under Your control to make Outputs for Yourself or for
+Your clients, as long as no one else receives the Kit or can use it.
+
+3. Larger businesses
+
+If Your Revenue OR Your Funding is JPY 100,000,000 or more, You must obtain a
+separate written agreement from the Licensor before Business Use. Revenue and
+Funding are tested separately, not added together.
+
+"Revenue" means the gross revenue of Your whole business for the most recently
+completed fiscal year. If no fiscal year has ended yet, use actual revenue
+since the business began, limited to the preceding twelve months, without
+annualizing. "Funding" means the cumulative external investment and business
+loans received since the business began, excluding revenue, a founder's own
+unborrowed funds, and non-repayable grants. Assess entities under common
+control together; splitting a business does not create separate allowances.
+
+Reassess Revenue when each fiscal year ends and Funding when new funds are
+received. Use that complied with this License before a threshold was reached
+is not charged retroactively. The terms of any agreement are set individually,
+and the Licensor is not obliged to offer one.
+
+4. No redistribution or integration
+
+You must not:
+
+(a) redistribute the Kit or any part of it, modified or not, free or paid.
+    This includes re-uploaded ZIPs, mirrors, package registries, installers,
+    bundling with other software, and release packages published from a fork;
+
+(b) incorporate the Kit or any part of it into another product or service, or
+    let others use it, including hosting the app for others or delivering Kit
+    code to their browsers or devices.
+
+The Licensor does not currently accept requests for permission to do these
+things.
+
+Viewing and forking the public repository within GitHub, as GitHub's Terms of
+Service allow, is not restricted. A fork must keep this License and existing
+notices and must be identified as unofficial. It is not permission to publish
+downloads, releases, or a hosted app from it.
+
+5. Bundled assets
+
+The bundled assets include the weighted donor body, the expression masks and
+pose data, example images, screenshots, logos, and other media supplied with
+the Kit. They are provided only for use within the Kit's workflow and
+documentation. You must not extract those assets for standalone use outside
+the Kit, upload them to external services for independent use, or distribute
+them separately, whether for commercial or non-commercial purposes.
+
+The weighted donor body may be loaded and modified locally only for body
+fitting and weight transfer. This restriction does not apply to Your Outputs
+under Section 6. Tripo logos belong to Tripo; show them only for sponsor
+attribution, in their original colors and proportions.
+
+6. Your Outputs
+
+The Licensor claims no ownership, royalty, attribution requirement, or
+restriction over Your Outputs. You may use, edit, sell, license, and
+distribute them, including on BOOTH or ELYTH. These rights continue after You
+stop using the Kit or reach the Section 3 threshold.
+
+This does not cover copies of Kit code, Skills, or bundled assets embedded in
+an Output. Rights in Your source artwork, third-party material, AI-generated
+content, and external services remain subject to their own terms.
+
+7. Third-party components and names
+
+Separately licensed components, listed in THIRD_PARTY_NOTICES.md, are governed
+by their own licenses, not this License. Keep their notices.
+
+No trademark or endorsement rights are granted. ELYTH, Tripo, OpenAI,
+Anthropic, Blender, and other names belong to their owners. External services
+require their own accounts, terms, and fees.
+
+8. Modifications
+
+You keep any copyright in Your own changes. Modifying, translating, or
+renaming the Kit does not remove this License from it, and You may not grant
+anyone broader rights in the Kit than You received.
+
+9. Updates
+
+This License applies to the version of the Kit it is supplied with. Later
+changes do not apply retroactively to copies already received.
+
+10. Breach
+
+Your permission ends if You materially breach this License. You must then stop
+using the Kit and remove any distribution under Your control. If You fix the
+breach within 30 days after being notified, Your permission is restored. Your
+rights in Outputs made while You had permission continue.
+
+11. No warranty; limitation of liability
+
+TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, THE KIT IS PROVIDED "AS IS",
+WITHOUT WARRANTIES OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE, AND NON-INFRINGEMENT. AI-ASSISTED WORKFLOWS
+MAY BE EXPERIMENTAL AND MAY REQUIRE MANUAL CORRECTION.
+
+TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, THE LICENSOR IS NOT LIABLE
+FOR DAMAGES ARISING FROM THE KIT OR ITS USE, INCLUDING LOST PROFITS, LOST DATA,
+BUSINESS INTERRUPTION, OR THIRD-PARTY SERVICE COSTS.
+
+12. Language and contact
+
+This English text is authoritative. Translations and explanations are provided
+for convenience only. For questions about this License or a Section 3
+agreement, email divedesign.info@gmail.com.
+Report bugs through GitHub Issues in the official repository. Do not post
+financial information or restricted assets in a public issue.

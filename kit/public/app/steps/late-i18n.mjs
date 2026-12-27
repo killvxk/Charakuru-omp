@@ -1,0 +1,73 @@
+// ⑥ Words of the rigging, expression, test-drive and finished screens (merged into i18n.mjs).
+export const lateJa={
+ 'late.rigged':'骨の入ったモデル','late.current':'今のモデル','late.show':'表示','late.std':'標準の骨','late.spr':'揺れもの',
+ 'late.move':'動かして確かめる','late.reset':'元に戻す','late.sway':'揺れものを確かめる',
+ 'late.expr':'表情','late.faceFocus':'顔に寄る','late.strength':'強さ','late.mouth':'口の形','late.say':'通して再生','late.blinkHead':'まばたき','late.blink':'ときどき自動でまばたき','late.gazeHead':'視線','late.gazeCam':'カメラを見る','late.gazeRange':'動く大きさ','late.gaze.front':'正面','late.gaze.up':'上','late.gaze.down':'下','late.gaze.left':'左','late.gaze.right':'右','late.none':'なし',
+ 'late.motions':'モーション','late.rest':'止めて立つ','late.addMotion':'モーションを登録','late.addMotionTip':'VRMA（VRM アニメーション）のファイルを選びます。登録したモーションは、どのキャラクターでも使えます',
+ 'late.motionAdded':'モーションを登録しました','late.motionBad':'このファイルはモーションとして読み込めません',
+ 'late.body':'全身','late.face':'顔','late.turn':'回す','late.play':'再生','late.pause':'一時停止','late.standing':'止めて立つ',
+ 'late.info':'モデル情報','late.more':'詳しく','late.name':'名前','late.author':'作者','late.version':'バージョン','late.contact':'連絡先',
+ 'late.avatar':'アバターの利用','late.commercial':'商用利用','late.modify':'改変','late.credit':'クレジット表記','late.saved':'保存しました',
+ 'late.exportTip':'VRM 1.0','late.size':'約{mb}MB','late.needAuthor':'モデル情報の「作者」を入れてから書き出してください',
+ 'late.remake':'作り直す…',
+ 'late.what':'何を直しますか','late.request':'修正内容','late.requestPh':'例：前髪をもう少し短く','late.attached':'一緒に渡すもの','late.attach':'今の画面の画像を添える','late.rules':'添える基本ルールを見る',
+ 'late.copyReq':'依頼文をコピーして依頼','late.attachFailed':'画面の画像を保存できませんでした',
+ 'late.toReview':'動作確認に進む','late.toReviewTip':'エージェントを使わずに、すぐ動作確認の工程へ進みます','late.toReviewNotYet':'表情を体に付けた VRM ができると押せます',
+ 'late.toReviewDone':'動作確認に進みました','late.toReviewDoneDesc':'動きを確かめて、モデル情報を入れます',
+ 'late.redoNote':'直したいところ','late.redoNoteTip':'「表情を作り直す」の依頼文に入ります','late.redoPh':'例：笑顔の口をもう少し小さく','late.redoNeedsNote':'直したいところを書くと押せます',
+ 'late.finished':'完成しました','late.finishedDesc':'調整や書き出しは、この画面とホームからできます'
+};
+export const lateEn={
+ 'late.rigged':'Rigged model','late.current':'Current model','late.show':'Show','late.std':'Standard bones','late.spr':'Swaying parts',
+ 'late.move':'Move to check','late.reset':'Reset','late.sway':'Check the swaying parts',
+ 'late.expr':'Expression','late.faceFocus':'Frame the face','late.strength':'Strength','late.mouth':'Mouth','late.say':'Play through','late.blinkHead':'Blink','late.blink':'Blink now and then','late.gazeHead':'Gaze','late.gazeCam':'Look at the camera','late.gazeRange':'How far the eyes turn','late.gaze.front':'Front','late.gaze.up':'Up','late.gaze.down':'Down','late.gaze.left':'Left','late.gaze.right':'Right','late.none':'None',
+ 'late.motions':'Motions','late.rest':'Stand still','late.addMotion':'Add a motion','late.addMotionTip':'Choose a VRMA (VRM animation) file. Added motions work with every character',
+ 'late.motionAdded':'Motion added','late.motionBad':'This file cannot be used as a motion',
+ 'late.body':'Body','late.face':'Face','late.turn':'Turn','late.play':'Play','late.pause':'Pause','late.standing':'Standing',
+ 'late.info':'Model info','late.more':'More','late.name':'Name','late.author':'Author','late.version':'Version','late.contact':'Contact',
+ 'late.avatar':'Who can use it','late.commercial':'Commercial use','late.modify':'Modification','late.credit':'Credit','late.saved':'Saved',
+ 'late.exportTip':'VRM 1.0','late.size':'about {mb} MB','late.needAuthor':'Enter the author in the model info before exporting',
+ 'late.remake':'Remake…',
+ 'late.what':'What to change','late.request':'Your request','late.requestPh':'e.g. make the bangs a little shorter','late.attached':'Attached','late.attach':'Attach a picture of this view','late.rules':'See the rules that are added',
+ 'late.copyReq':'Copy the request','late.attachFailed':'Could not save the picture of the view',
+ 'late.toReview':'Go on to the test drive','late.toReviewTip':'Moves on to the test drive right away, without the agent','late.toReviewNotYet':'Available once the expressions are on the body in the VRM',
+ 'late.toReviewDone':'On to the test drive','late.toReviewDoneDesc':'Try the motions and fill in the model info',
+ 'late.redoNote':'What to change','late.redoNoteTip':'Goes into the request to redo the expressions','late.redoPh':'e.g. make the smiling mouth a little smaller','late.redoNeedsNote':'Write what to change first',
+ 'late.finished':'Finished','late.finishedDesc':'Adjust or export it from here or from the home'
+};
+export const lateKo={
+ 'late.rigged':'뼈대가 들어간 모델','late.current':'현재 모델','late.show':'표시','late.std':'표준 뼈대','late.spr':'흔들림 부위',
+ 'late.move':'움직여서 확인','late.reset':'원래대로','late.sway':'흔들림 부위 확인',
+ 'late.expr':'표정','late.faceFocus':'얼굴로 다가가기','late.strength':'강도','late.mouth':'입 모양','late.say':'이어서 재생','late.blinkHead':'눈 깜빡임','late.blink':'가끔 자동으로 눈 깜빡임','late.gazeHead':'시선','late.gazeCam':'카메라를 보기','late.gazeRange':'움직이는 크기','late.gaze.front':'정면','late.gaze.up':'위','late.gaze.down':'아래','late.gaze.left':'왼쪽','late.gaze.right':'오른쪽','late.none':'없음',
+ 'late.motions':'모션','late.rest':'멈춰 서기','late.addMotion':'모션 등록','late.addMotionTip':'VRMA(VRM 애니메이션) 파일을 고릅니다. 등록한 모션은 모든 캐릭터에서 쓸 수 있습니다',
+ 'late.motionAdded':'모션을 등록했습니다','late.motionBad':'이 파일은 모션으로 불러올 수 없습니다',
+ 'late.body':'전신','late.face':'얼굴','late.turn':'돌리기','late.play':'재생','late.pause':'일시 정지','late.standing':'멈춰 서기',
+ 'late.info':'모델 정보','late.more':'자세히','late.name':'이름','late.author':'제작자','late.version':'버전','late.contact':'연락처',
+ 'late.avatar':'아바타 이용','late.commercial':'상업적 이용','late.modify':'수정','late.credit':'크레딧 표기','late.saved':'저장했습니다',
+ 'late.exportTip':'VRM 1.0','late.size':'약 {mb}MB','late.needAuthor':'모델 정보의 “제작자”를 입력한 뒤 내보내 주세요',
+ 'late.remake':'다시 만들기…',
+ 'late.what':'무엇을 고칠까요','late.request':'수정 내용','late.requestPh':'예: 앞머리를 조금 더 짧게','late.attached':'함께 보낼 것','late.attach':'지금 화면의 이미지 첨부','late.rules':'함께 붙는 기본 규칙 보기',
+ 'late.copyReq':'요청문을 복사해서 요청','late.attachFailed':'화면 이미지를 저장하지 못했습니다',
+ 'late.toReview':'동작 확인으로 넘어가기','late.toReviewTip':'에이전트를 쓰지 않고 바로 동작 확인 단계로 넘어갑니다','late.toReviewNotYet':'표정을 몸에 붙인 VRM이 생기면 누를 수 있습니다',
+ 'late.toReviewDone':'동작 확인으로 넘어갔습니다','late.toReviewDoneDesc':'움직임을 확인하고 모델 정보를 입력합니다',
+ 'late.redoNote':'고치고 싶은 곳','late.redoNoteTip':'“표정 다시 만들기” 요청문에 들어갑니다','late.redoPh':'예: 웃는 입을 조금 더 작게','late.redoNeedsNote':'고치고 싶은 곳을 적으면 누를 수 있습니다',
+ 'late.finished':'완성했습니다','late.finishedDesc':'조정과 내보내기는 이 화면과 홈에서 할 수 있습니다'
+};
+export const lateZh={
+ 'late.rigged':'已绑定的模型','late.current':'当前模型','late.show':'显示','late.std':'标准骨骼','late.spr':'摆动部位',
+ 'late.move':'活动检查','late.reset':'恢复原样','late.sway':'检查摆动部位',
+ 'late.expr':'表情','late.faceFocus':'靠近脸部','late.strength':'强度','late.mouth':'口型','late.say':'连续播放','late.blinkHead':'眨眼','late.blink':'不时自动眨眼','late.gazeHead':'视线','late.gazeCam':'看向镜头','late.gazeRange':'转动幅度','late.gaze.front':'正面','late.gaze.up':'上','late.gaze.down':'下','late.gaze.left':'左','late.gaze.right':'右','late.none':'无',
+ 'late.motions':'动作','late.rest':'停下站立','late.addMotion':'添加动作','late.addMotionTip':'选择 VRMA（VRM 动画）文件。添加的动作可用于所有角色',
+ 'late.motionAdded':'已添加动作','late.motionBad':'此文件无法作为动作载入',
+ 'late.body':'全身','late.face':'脸部','late.turn':'旋转','late.play':'播放','late.pause':'暂停','late.standing':'停下站立',
+ 'late.info':'模型信息','late.more':'详细','late.name':'名称','late.author':'作者','late.version':'版本','late.contact':'联系方式',
+ 'late.avatar':'虚拟形象的使用','late.commercial':'商业使用','late.modify':'修改','late.credit':'署名','late.saved':'已保存',
+ 'late.exportTip':'VRM 1.0','late.size':'约 {mb}MB','late.needAuthor':'请先在模型信息中填写“作者”再导出',
+ 'late.remake':'重新制作…',
+ 'late.what':'要修改什么','late.request':'修改内容','late.requestPh':'例：把刘海再剪短一点','late.attached':'一起发送','late.attach':'附上当前画面的图像','late.rules':'查看附带的基本规则',
+ 'late.copyReq':'复制请求文本并请求','late.attachFailed':'无法保存画面的图像',
+ 'late.toReview':'进入动作测试','late.toReviewTip':'不使用智能体，直接进入动作测试步骤','late.toReviewNotYet':'表情装到身体上的 VRM 完成后即可点击',
+ 'late.toReviewDone':'已进入动作测试','late.toReviewDoneDesc':'检查动作，并填写模型信息',
+ 'late.redoNote':'想修改的地方','late.redoNoteTip':'会写进“重新制作表情”的请求文本','late.redoPh':'例：把笑脸的嘴再缩小一点','late.redoNeedsNote':'写下想修改的地方后即可点击',
+ 'late.finished':'已完成','late.finishedDesc':'可以在此画面和首页进行调整和导出'
+};
